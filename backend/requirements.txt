@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pymongo
+pydantic[email]
+python-dotenv
+bcrypt
+python-jose[cryptography]
+python-multipart
+scikit-learn
+pandas
+numpy
+joblib
+httpx
